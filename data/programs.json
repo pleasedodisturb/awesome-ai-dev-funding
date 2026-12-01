@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-07-19",
-  "total": 278,
+  "last_verified": "2026-12-01",
+  "total": 279,
   "categories": [
     {
       "id": "ai-lab-credits",
@@ -94,8 +94,8 @@
       "entity": "Incorporated startup",
       "geography": "Global",
       "url": "https://claude.com/programs/startups",
-      "status": "conditional",
-      "notes": "VC referral effectively required for top tiers."
+      "status": "closed",
+      "notes": "Cohort full as of Dec 2026: \"Our current cohort is now full, and we're not accepting new applications right now.\" VC referral effectively required for top tiers when open. Re-check for reopening."
     },
     {
       "id": "ai-lab-credits-claude-builder-clubs-campus",
@@ -270,8 +270,8 @@
       "entity": "Startup <Series B <7yrs",
       "geography": "EU-friendly",
       "url": "https://mistral.ai",
-      "status": "open",
-      "notes": "No-VC required EU credit program. Cohort-based."
+      "status": "closed",
+      "notes": "mistral.ai/startups now 404s and no page on mistral.ai references the program as of Dec 2026 (likely discontinued, unconfirmed by direct Mistral statement). Previously: no-VC-required EU credit program, cohort-based."
     },
     {
       "id": "ai-lab-credits-meta-llama-startup-program",
@@ -366,8 +366,8 @@
       "entity": "Early-stage startups",
       "geography": "Global",
       "url": "https://groq.com",
-      "status": "open",
-      "notes": "Pitch agentic workloads needing many sequential calls."
+      "status": "closed",
+      "notes": "groq.com/groq-for-startups and /apply-to-groq-for-startups now render generic homepage content with no mention of the program as of Dec 2026 (appears discontinued, ~Aug 2026). Previously pitched agentic workloads needing many sequential calls."
     },
     {
       "id": "ai-lab-credits-cerebras-free-tier",
@@ -543,7 +543,7 @@
       "geography": "Global",
       "url": "https://goose-docs.ai/grants/",
       "status": "open",
-      "notes": "Rolling, open (re-verified Jul 2026). Goose moved to Linux Foundation Agentic AI Foundation Apr 2026 — apply via goose-docs.ai/grants Google Form (old block.github.io URL is dead). Focus: MCP integrations, security audits, agent autonomy, multi-modal, real-world automation. Milestone-based quarterly payouts; work must not be employer/client-funded. Launched Jul 2025 (no fresh 2026 round — continuous)."
+      "notes": "Rolling, open (re-verified Dec 2026). Program is now run by Spiral (spiral.xyz/grants), not a standalone AAIF Google Form — apply by emailing grants@spiral.xyz per goose-docs.ai/grants and spiral.xyz/grants. ~$100K USD/grant, typically 12mo, non-commercial OSS AI work. Framing is now generic \"open source AI\" rather than Goose-specific (MCP/security-audit language dropped from the primary page)."
     },
     {
       "id": "oss-framework-grants-uk-sovereign-ai-fund",
@@ -694,7 +694,7 @@
       "name": "Anthropic Claude for OSS",
       "category_id": "oss-framework-grants",
       "category": "OSS Framework Grants",
-      "amount": "$1.2K (6mo Max 20x)",
+      "amount": "6mo Claude Ultra subscription (~$1.2K value)",
       "amount_max_usd": 6000000,
       "type": "Subscription",
       "solo_ok": "yes",
@@ -703,7 +703,7 @@
       "geography": "Global",
       "url": "https://claude.com/contact-sales/claude-for-oss",
       "status": "open",
-      "notes": "Closes Jun 30 2026. No-brainer if you maintain anything popular."
+      "notes": "Benefit relabeled \"Claude Ultra\" (was \"Max 20x\"/\"Max plan\"); dollar value unchanged (~$200/mo x 6mo). Rolling applications, no stated close date (the old \"Closes Jun 30 2026\" note is stale, removed). Program capped at 10,000 approved recipients total. Eligibility (any one): 500+ dependent repos, 200K+ combined monthly downloads, core committer on a major project, 100+ merged PRs in 12mo, 20+ outside contributors with merged PRs, or OpenSSF criticality score ≥0.4 — plus a discretionary \"Ecosystem Impact Track\" for maintainers who miss those bars. No-brainer if you clear any bar."
     },
     {
       "id": "oss-framework-grants-numfocus-small-dev-grants",
@@ -766,8 +766,8 @@
       "entity": "OSS hosted on Vercel",
       "geography": "Global",
       "url": "https://vercel.com/open-source-program",
-      "status": "open",
-      "notes": "Quarterly cohorts."
+      "status": "closed",
+      "notes": "Spring 2026 cohort applications closed as of Dec 2026 (\"Applications are currently closed.\"); next window unannounced. Page states an accepted project only reopens eligibility after 3 years in the program."
     },
     {
       "id": "oss-framework-grants-hugging-face-gpu-grants",
@@ -1558,7 +1558,7 @@
       "name": "Anthropic Claude for OSS",
       "category_id": "cloud-compute-credits",
       "category": "Cloud Compute Credits",
-      "amount": "$200/mo Max plan x 6mo",
+      "amount": "6mo Claude Ultra subscription (~$1.2K value)",
       "amount_max_usd": 6000000,
       "type": "Subscription",
       "solo_ok": "yes",
@@ -1567,7 +1567,7 @@
       "geography": "Global",
       "url": "https://claude.com/contact-sales/claude-for-oss",
       "status": "open",
-      "notes": "Closes Jun 30 2026."
+      "notes": "Benefit relabeled \"Claude Ultra\" (was \"Max 20x\"/\"Max plan\"); dollar value unchanged (~$200/mo x 6mo). Rolling applications, no stated close date (the old \"Closes Jun 30 2026\" note is stale, removed). Program capped at 10,000 approved recipients total. Eligibility (any one): 500+ dependent repos, 200K+ combined monthly downloads, core committer on a major project, 100+ merged PRs in 12mo, 20+ outside contributors with merged PRs, or OpenSSF criticality score ≥0.4 — plus a discretionary \"Ecosystem Impact Track\" for maintainers who miss those bars. No-brainer if you clear any bar."
     },
     {
       "id": "cloud-compute-credits-openai-startup-program-t1",
@@ -4246,8 +4246,8 @@
       "name": "OpenAI GPT-5.5 Bio Bounty",
       "category_id": "production-revenue",
       "category": "Production & Revenue Paths",
-      "amount": "Up to $25K (single winner)",
-      "amount_max_usd": 25000,
+      "amount": "Up to $50K (single winner)",
+      "amount_max_usd": 50000,
       "type": "Bug bounty",
       "solo_ok": "conditional",
       "solo_ok_raw": "Conditional",
@@ -4255,7 +4255,7 @@
       "geography": "Global",
       "url": "https://openai.com/index/gpt-5-5-bio-bug-bounty/",
       "status": "open",
-      "notes": "Apr 28 - Jul 27 2026 window. Only 1st earns full."
+      "notes": "Reward raised from $25K to $50K for a universal jailbreak (per openai.com/index/gpt-5-5-bio-bug-bounty, Dec 2026). Invitation-only and NDA-gated — accepted applicants must already hold ChatGPT accounts and sign an NDA before testing; not a cold-apply bounty. Do not conflate with other OpenAI/Anthropic bounty tiers."
     },
     {
       "id": "production-revenue-hackerone-ai-red-team",
@@ -4480,6 +4480,22 @@
       "url": "https://www.indiehackers.com",
       "status": "conditional",
       "notes": "Variable."
+    },
+    {
+      "id": "gov-foundation-grants-nlnet-codesupply",
+      "name": "NLnet CodeSupply",
+      "category_id": "gov-foundation-grants",
+      "category": "Government & Foundation Grants",
+      "amount": "€5K-€50K",
+      "amount_max_usd": 50000,
+      "type": "Cash (non-dilutive)",
+      "solo_ok": "yes",
+      "solo_ok_raw": "Yes (individual or collective without legal entity)",
+      "entity": "Individual / no legal entity required",
+      "geography": "Global",
+      "url": "https://nlnet.nl/codesupply/",
+      "status": "open",
+      "notes": "Second call opened Nov 3 2026, deadline Jan 3 2027 (12:00 CET). ~€400K budget pool reserved for this call. Focus: software supply-chain security via packaging metadata. Results must be released under a recognised FOSS license. Strong fit for the AI-agent security toolchain's supply-chain-analysis component. Apply via nlnet.nl/propose/ (no EU residency restriction found on the primary page for this specific call)."
     }
   ]
 }

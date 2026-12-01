@@ -1,6 +1,6 @@
 # Awesome AI Dev Funding [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Curated list of funding programs for AI developers — credits, grants, fellowships, accelerators, bounties, and revenue paths. **278 programs across 7 categories**, last verified 2026-07-19.
+> Curated list of funding programs for AI developers — credits, grants, fellowships, accelerators, bounties, and revenue paths. **279 programs across 7 categories**, last verified 2026-12-01.
 
 Built for **solo AI developers** without VC backing or institutional affiliation. Every program is annotated with whether it's actually accessible to a solo dev, the realistic award amount, and the current status.
 
@@ -16,7 +16,7 @@ Built for **solo AI developers** without VC backing or institutional affiliation
 - [OSS Framework Grants](#oss-framework-grants) (24)
 - [Cloud Compute Credits](#cloud-compute-credits) (46)
 - [Accelerators & Fellowships](#accelerators--fellowships) (33)
-- [Government & Foundation Grants](#government--foundation-grants) (55)
+- [Government & Foundation Grants](#government--foundation-grants) (56)
 - [Crypto / Web3 Grants](#crypto--web3-grants) (39)
 - [Production & Revenue Paths](#production--revenue-paths) (50)
 - [Interactive site](#interactive-site)
@@ -44,22 +44,22 @@ _31 programs_
 | 🟠 [Anthropic AI for Science](https://www.anthropic.com/ai-for-science-program-rules) | Up to $20K / 6 mo | No | Open | First Monday monthly review. Bio/life sciences focus. Top pick #1 if academic affiliation. |
 | 🟡 [Meta Llama Startup Program](https://www.llama.com/programs/startups/) | Up to $36K ($6K x 6 mo) | Conditional | Open | Best non-equity Llama credits. US-only filter. |
 | 🟡 [Anthropic Economic Futures](https://www.anthropic.com/economic-futures/program) | $5K credits + $10–50K research grant | Conditional | Open | Quarterly cycles; next ~June 2026. Empirical economics framing required. |
-| 🟡 [Mistral Mistralship](https://mistral.ai) | €30K (~$33K) La Plateforme credits | Conditional | Open | No-VC required EU credit program. Cohort-based. |
-| 🟡 [Groq for Startups](https://groq.com) | $10K | Conditional | Open | Pitch agentic workloads needing many sequential calls. |
 | 🟡 [Perplexity Sonar Startup](https://www.perplexity.ai/api-platform) | ~$5K | Conditional | Open | Only if grounded web search needed. |
 | 🟠 [Google Gemini for Research](https://ai.google.dev/gemini-api/docs/gemini-for-research) | Credits + higher rate limits | No | Open | Monthly review. Top pick #2 if academic tie. |
 | 🟡 [Cohere Catalyst Grants](https://cohere.com/research/grants) | Free API access (undisclosed $) | Conditional | Open | Quarterly cohorts. Fall 2026 under review. |
 | 🟡 [Fireworks for Startups](https://fireworks.ai/startup-program) | Build credits + rate limits | Conditional | Open | Best if stack already on Fireworks. |
 | 🟡 [Meta Llama Impact Grants](https://llama.meta.com/llama-impact-grants/) | $300K–$500K | Conditional | Conditional | AI Glasses track closed Mar 9 2026. Annual cycle. |
 | 🟡 [Google for Startups Cloud (AI Tier)](https://cloud.google.com/startup/ai) | Up to $350K (incl. $10K LLM) | No | Conditional | Requires qualifying VC funding seed–Series A. |
-| 🟡 [Anthropic Startup Program](https://claude.com/programs/startups) | $25K–$100K+ | Conditional | Conditional | VC referral effectively required for top tiers. |
 | 🟡 [AI Grant (Friedman/Gross)](https://aigrant.com) | $5K–$50K cash or compute | Yes | Conditional | Annual batches. Friedman+Gross at Meta — future uncertain. |
 | 🟡 [OpenAI for Startups (Tier 2/3)](https://openai.com/startups/) | $2.5K base + more via VC | Conditional | Conditional | Cold apps land sparse $1K. EV-per-effort poor. |
 | 🟡 [Claude Builder Clubs / Campus](https://claude.com/programs/campus) | Pro + ~$50/mo API | No | Conditional | Spring 2026 closed; Fall 2026 open. |
 | 🟡 [Cohere Startup Program](https://cohere.com/startup-program-application) | Up to 25% discount | Conditional | Conditional | Discount only — not pure credits. Skip for token-grant goals. |
 | 🟡 [Google AI Studio Free Tier](https://ai.google.dev/gemini-api/docs/billing) | $0 (always-on) | Yes | Conditional | Limits cut 50–80% Dec 2025; Pro paywalled Apr 1 2026. |
 | 🟡 [Replicate (via AI Grant)](https://replicate.com) | Credits + cash via partner | No | Conditional | No standalone OSS program. Pursue AI Grant directly. |
+| 🔴 [Anthropic Startup Program](https://claude.com/programs/startups) | $25K–$100K+ | Conditional | Closed | Cohort full as of Dec 2026: "Our current cohort is now full, and we're not accepting new applications right... |
 | 🔴 [OpenAI Grove](https://openai.com/index/openai-grove/) | $50K credits + program | Yes | Closed | Cohort 2 closed Jan 12 2026. No Cohort 3 dates. |
+| 🔴 [Mistral Mistralship](https://mistral.ai) | €30K (~$33K) La Plateforme credits | Conditional | Closed | mistral.ai/startups now 404s and no page on mistral.ai references the program as of Dec 2026 (likely discon... |
+| 🔴 [Groq for Startups](https://groq.com) | $10K | Conditional | Closed | groq.com/groq-for-startups and /apply-to-groq-for-startups now render generic homepage content with no ment... |
 
 ## OSS Framework Grants
 
@@ -67,14 +67,13 @@ _24 programs_
 
 | Program | Amount | Solo OK | Status | Notes |
 | --- | --- | --- | --- | --- |
-| 🟢 [Anthropic Claude for OSS](https://claude.com/contact-sales/claude-for-oss) | $1.2K (6mo Max 20x) | Yes | Open | Closes Jun 30 2026. No-brainer if you maintain anything popular. |
-| 🟢 [Block Goose Grant](https://goose-docs.ai/grants/) | Up to $100K | Yes | Open | Rolling, open (re-verified Jul 2026). Goose moved to Linux Foundation Agentic AI Foundation Apr 2026 — appl... |
+| 🟢 [Anthropic Claude for OSS](https://claude.com/contact-sales/claude-for-oss) | 6mo Claude Ultra subscription (~$1.2K value) | Yes | Open | Benefit relabeled "Claude Ultra" (was "Max 20x"/"Max plan"); dollar value unchanged (~$200/mo x 6mo). Rolli... |
+| 🟢 [Block Goose Grant](https://goose-docs.ai/grants/) | Up to $100K | Yes | Open | Rolling, open (re-verified Dec 2026). Program is now run by Spiral (spiral.xyz/grants), not a standalone AA... |
 | 🟢 [FLOSS/fund (Zerodha)](https://floss.fund/) | $10K–$100K | Yes | Open | $1M annual. funding.json manifest submission. |
 | 🟢 [Daytona Startup Credits](https://www.daytona.io/startups) | $50K credits | Yes | Open | Useful for sandboxed code execution use cases. |
 | 🟢 [OpenAI Codex OSS Fund](https://openai.com/form/codex-open-source-fund/) | $25K API credits | Yes | Open | Rolling. Bonus: ≥1K star repos get free ChatGPT Pro. |
 | 🟢 [Modal Startup Credits](https://modal.com/startups) | $25K | Yes | Open | Pair with Codex Fund for compute + inference coverage. |
 | 🟢 [NumFOCUS Small Dev Grants](https://numfocus.org/programs/small-development-grants) | $10K | Yes | Open | Sept/Oct 2026 cycle. GitHub PR-based submission. |
-| 🟢 [Vercel OSS Program](https://vercel.com/open-source-program) | $3.6K + partner credits | Yes | Open | Quarterly cohorts. |
 | 🟢 [E2B Hobby Credits](https://e2b.dev/pricing) | $100 one-time | Yes | Open | Trivial signup. First steps for sandbox infra. |
 | 🟢 [Hugging Face GPU Grants](https://huggingface.co/) | In-kind GPU | Yes | Open | Apply via Space discussion thread. Trivial if you have a Space. |
 | 🟢 [fal Research Grants](https://fal.ai/grants) | In-kind compute | Yes | Open | Email grants@fal.ai with project description. |
@@ -91,6 +90,7 @@ _24 programs_
 | 🟡 [HF Fellowship Program](https://huggingface.co/blog/fellowship) | Compensated fellow status | No | Conditional | Nomination-only by HF team or existing Fellows. |
 | 🔴 [AI Grant (Friedman/Gross) Batch 4](https://aigrant.com) | $250K SAFE + $600K credits | Yes | Closed | Batch 4 closed; B5 TBA. Founders both at Meta — uncertain. |
 | 🔴 [Mozilla Democracy x AI](https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/democracy-ai-cohort/) | $50K base / $300K Sustain | Conditional | Closed | 2026 closed Mar 16; final selection Jun 1 2026. |
+| 🔴 [Vercel OSS Program](https://vercel.com/open-source-program) | $3.6K + partner credits | Yes | Closed | Spring 2026 cohort applications closed as of Dec 2026 ("Applications are currently closed."); next window u... |
 
 ## Cloud Compute Credits
 
@@ -98,7 +98,7 @@ _46 programs_
 
 | Program | Amount | Solo OK | Status | Notes |
 | --- | --- | --- | --- | --- |
-| 🟢 [Anthropic Claude for OSS](https://claude.com/contact-sales/claude-for-oss) | $200/mo Max plan x 6mo | Yes | Open | Closes Jun 30 2026. |
+| 🟢 [Anthropic Claude for OSS](https://claude.com/contact-sales/claude-for-oss) | 6mo Claude Ultra subscription (~$1.2K value) | Yes | Open | Benefit relabeled "Claude Ultra" (was "Max 20x"/"Max plan"); dollar value unchanged (~$200/mo x 6mo). Rolli... |
 | 🟢 [Cerebras Free Tier](https://www.cerebras.ai/pricing) | 1M tokens/day | Yes | Open | Best free tier in 2026. 8K context cap. |
 | 🟢 [Linode/Akamai Rise](https://www.linode.com/start-ups/rise/) | Up to $120K (Y1) | Yes | Open | 3-yr program. Y1 unused doesn't roll. |
 | 🟢 [Oracle for Startups](https://www.oracle.com/cloud/oracle-for-startups/) | Up to ~$100K equiv | Yes | Open | 70% discount on paid usage. Niche AI integrations. |
@@ -187,7 +187,7 @@ _33 programs_
 
 ## Government & Foundation Grants
 
-_55 programs_
+_56 programs_
 
 | Program | Amount | Solo OK | Status | Notes |
 | --- | --- | --- | --- | --- |
@@ -196,6 +196,7 @@ _55 programs_
 | 🟢 [Foresight Institute AI Safety/Science Nodes](https://foresight.org/grants/grants-ai-for-science-safety/) | $10K-$100K | Yes | Open | Last day of every month deadline. |
 | 🟢 [Mercatus Emergent Ventures](https://www.mercatus.org/emergent-ventures) | $10K-$100K typical | Yes | Open | Tyler Cowen reads. Highly solo-friendly. |
 | 🟢 [LTFF AI Safety Upskilling Grants](https://funds.effectivealtruism.org) | $5K-$50K | Yes | Open | Career transitions / upskilling. |
+| 🟢 [NLnet CodeSupply](https://nlnet.nl/codesupply/) | €5K-€50K | Yes | Open | Second call opened Nov 3 2026, deadline Jan 3 2027 (12:00 CET). ~€400K budget pool reserved for this call. ... |
 | 🟢 [AI Safety Camp](https://aisafety.camp) | Up to $36K (lead) | Yes | Open | Remote-friendly structured volunteer/stipend mix. |
 | 🟢 [Long-Term Future Fund (LTFF)](https://funds.effectivealtruism.org/funds/far-future) | Median $25K | Yes | Open | Best AI-safety fund for unaffiliated solo. 1-3mo decisions. |
 | 🟢 [MATS (Berkeley)](https://www.matsprogram.org/) | $15K stipend + compute + housing | Yes | Open | $12K compute + housing + travel. |
@@ -331,8 +332,8 @@ _50 programs_
 | 🟢 [Anthropic MCP Marketplace](https://www.anthropic.com/partners/mcp) | Per-call / freemium | Yes | Open | Top earner ~£400 MRR. First-mover wins. |
 | 🟠 [Re:cap](https://www.re-cap.com) | €100K-€10M | No | Open | Germany/EU only. |
 | 🟡 [Konwinski Prize](https://www.kaggle.com/competitions/konwinski-prize) | $1M grand | Conditional | Open | 90% GH issue resolver bar — very hard. |
+| 🟡 [OpenAI GPT-5.5 Bio Bounty](https://openai.com/index/gpt-5-5-bio-bug-bounty/) | Up to $50K (single winner) | Conditional | Open | Reward raised from $25K to $50K for a universal jailbreak (per openai.com/index/gpt-5-5-bio-bug-bounty, Dec... |
 | 🟡 [HackerOne AI Red Team](https://www.hackerone.com/product/ai-red-teaming) | $5K-$50K per program | Conditional | Open | 750+ AI specialists in 2026. |
-| 🟡 [OpenAI GPT-5.5 Bio Bounty](https://openai.com/index/gpt-5-5-bio-bug-bounty/) | Up to $25K (single winner) | Conditional | Open | Apr 28 - Jul 27 2026 window. Only 1st earns full. |
 | 🟡 [AMD AI Developer Program](https://lablab.ai) | $21.5K + GPU prizes | Conditional | Open | Hardware ROI. |
 | 🟡 [Hum Capital](https://humcapital.com) | Match to lenders | Conditional | Open | Brokerage feel. |
 | 🟡 [Acquire.com financing](https://acquire.com) | Up to deal value | Conditional | Open | Roll up small AI micro-SaaS. |
