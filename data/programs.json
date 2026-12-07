@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-07-19",
-  "total": 278,
+  "last_verified": "2026-12-07",
+  "total": 279,
   "categories": [
     {
       "id": "ai-lab-credits",
@@ -41,13 +41,13 @@
       "amount": "Up to $20K / 6 mo",
       "amount_max_usd": 6000000,
       "type": "Credits",
-      "solo_ok": "no",
-      "solo_ok_raw": "No (academic only)",
-      "entity": "Academic/nonprofit",
+      "solo_ok": "conditional",
+      "solo_ok_raw": "Conditional (no academic affiliation required)",
+      "entity": "Individual OK",
       "geography": "Global",
       "url": "https://www.anthropic.com/ai-for-science-program-rules",
       "status": "open",
-      "notes": "First Monday monthly review. Bio/life sciences focus. Top pick #1 if academic affiliation."
+      "notes": "First Monday monthly review. Bio/life sciences focus. Program rules confirm institutional affiliation is NOT required — independent individuals (18+) may apply directly, subject to country restrictions and discretionary selection (verified 2026-12-07)."
     },
     {
       "id": "ai-lab-credits-anthropic-economic-futures",
@@ -62,8 +62,8 @@
       "entity": "Academic/policy researchers",
       "geography": "Global",
       "url": "https://www.anthropic.com/economic-futures/program",
-      "status": "open",
-      "notes": "Quarterly cycles; next ~June 2026. Empirical economics framing required."
+      "status": "closed",
+      "notes": "Research Awards track confirmed CLOSED as of Dec 2026 — program page states \"We are not currently accepting applications.\" Empirical economics framing required if/when it reopens (verified 2026-12-07)."
     },
     {
       "id": "ai-lab-credits-anthropic-external-researcher-access",
@@ -102,16 +102,16 @@
       "name": "Claude Builder Clubs / Campus",
       "category_id": "ai-lab-credits",
       "category": "AI Lab Credits",
-      "amount": "Pro + ~$50/mo API",
-      "amount_max_usd": 50,
-      "type": "Credits + Pro",
+      "amount": "$3,600 stipend + API credits",
+      "amount_max_usd": 3600,
+      "type": "Cash + Credits",
       "solo_ok": "no",
       "solo_ok_raw": "No (students only)",
       "entity": "Students",
       "geography": "Select unis",
       "url": "https://claude.com/programs/campus",
-      "status": "conditional",
-      "notes": "Spring 2026 closed; Fall 2026 open."
+      "status": "closed",
+      "notes": "Fall 2026 application window (Sep 1-12) closed; runs as full school-year cohort through Jun 2027. Benefit restructured to $3,600 cash stipend + API credits (no Pro subscription mentioned on current page). Students-only, work-authorization required (verified 2026-12-07)."
     },
     {
       "id": "ai-lab-credits-openai-researcher-access-program",
@@ -270,8 +270,8 @@
       "entity": "Startup <Series B <7yrs",
       "geography": "EU-friendly",
       "url": "https://mistral.ai",
-      "status": "open",
-      "notes": "No-VC required EU credit program. Cohort-based."
+      "status": "closed",
+      "notes": "Likely discontinued — mistral.ai/en/startups and mistral.ai/news/mistralship both return HTTP 404 as of Dec 2026, with no official closure notice found (verified 2026-12-07)."
     },
     {
       "id": "ai-lab-credits-meta-llama-startup-program",
@@ -531,19 +531,19 @@
     },
     {
       "id": "oss-framework-grants-block-goose-grant",
-      "name": "Block Goose Grant",
+      "name": "Goose Grant (now Spiral Grants)",
       "category_id": "oss-framework-grants",
       "category": "OSS Framework Grants",
-      "amount": "Up to $100K",
+      "amount": "~$100K / 12mo",
       "amount_max_usd": 100000,
       "type": "Cash (milestone)",
       "solo_ok": "yes",
       "solo_ok_raw": "Yes",
       "entity": "Individuals or small teams",
       "geography": "Global",
-      "url": "https://goose-docs.ai/grants/",
+      "url": "https://spiral.xyz/grants/",
       "status": "open",
-      "notes": "Rolling, open (re-verified Jul 2026). Goose moved to Linux Foundation Agentic AI Foundation Apr 2026 — apply via goose-docs.ai/grants Google Form (old block.github.io URL is dead). Focus: MCP integrations, security audits, agent autonomy, multi-modal, real-world automation. Milestone-based quarterly payouts; work must not be employer/client-funded. Launched Jul 2025 (no fresh 2026 round — continuous)."
+      "notes": "Administration changed — goose-docs.ai/grants/ now states the program \"is now administered by Spiral\" and redirects applicants to spiral.xyz/grants (old Google Form path is dead). Spiral describes ~$100K/12-month grants for non-commercial open-source AI or Bitcoin projects, apply by emailing grants@spiral.xyz; the MCP/agent-autonomy framing from the old Goose program is no longer stated explicitly on the redirect page. Amount ceiling unchanged from prior data; exact Spiral eligibility wording not independently re-fetched (verified via goose-docs.ai redirect 2026-12-07 — recommend re-check spiral.xyz/grants directly before applying)."
     },
     {
       "id": "oss-framework-grants-uk-sovereign-ai-fund",
@@ -622,8 +622,8 @@
       "entity": "Any FOSS project",
       "geography": "Global",
       "url": "https://floss.fund/",
-      "status": "open",
-      "notes": "$1M annual. funding.json manifest submission."
+      "status": "conditional",
+      "notes": "$1M annual, funding.json manifest submission required (dir.floss.fund/submit). FAQ states focus is on \"existing, widely used, impactful projects\" — very new or minimally-used projects are not currently considered, which may affect early-stage projects until they build adoption (verified 2026-12-07)."
     },
     {
       "id": "oss-framework-grants-mozilla-builders-accelerator",
@@ -694,16 +694,16 @@
       "name": "Anthropic Claude for OSS",
       "category_id": "oss-framework-grants",
       "category": "OSS Framework Grants",
-      "amount": "$1.2K (6mo Max 20x)",
+      "amount": "6mo Claude Ultra subscription (~$1.2K value)",
       "amount_max_usd": 6000000,
       "type": "Subscription",
       "solo_ok": "yes",
       "solo_ok_raw": "Yes",
-      "entity": "Maintainer 5K+ stars or 1M+ npm dl/mo",
+      "entity": "500+ dependent repos OR 100+ packages OR 200K+ monthly downloads OR core maintainer OR 100+ merged PRs/12mo OR 20+ external contributors OR OpenSSF criticality >=0.4",
       "geography": "Global",
       "url": "https://claude.com/contact-sales/claude-for-oss",
       "status": "open",
-      "notes": "Closes Jun 30 2026. No-brainer if you maintain anything popular."
+      "notes": "No fixed deadline on current page (rolling/open-ended — old \"Closes Jun 30 2026\" is stale), subject to a 10,000-recipient cap per Anthropic's terms. Benefit renamed from \"Max 20x\" to \"Claude Ultra\" (Anthropic's Oct 2026 tier rename). Explicit eligibility thresholds now spelled out; borderline maintainers encouraged to apply anyway (verified 2026-12-07)."
     },
     {
       "id": "oss-framework-grants-numfocus-small-dev-grants",
@@ -912,6 +912,22 @@
       "url": "https://huggingface.co/blog/fellowship",
       "status": "conditional",
       "notes": "Nomination-only by HF team or existing Fellows."
+    },
+    {
+      "id": "oss-framework-grants-nlnet-codesupply",
+      "name": "NLnet CodeSupply",
+      "category_id": "oss-framework-grants",
+      "category": "OSS Framework Grants",
+      "amount": "EUR 5,000-50,000",
+      "amount_max_usd": 50000,
+      "type": "Cash",
+      "solo_ok": "yes",
+      "solo_ok_raw": "Yes (individual applicant type, no legal entity required)",
+      "entity": "Individual OK",
+      "geography": "EU dimension required (Germany qualifies)",
+      "url": "https://nlnet.nl/codesupply/",
+      "status": "open",
+      "notes": "Status changed from \"coming soon\" — second call opened Nov 3 2026, deadline Jan 3 2027 12:00 CET. Open-call budget EUR 400,000. Results must be released under a recognized FOSS license. Strong fit: individuals without a legal entity can apply via nlnet.nl/propose/, and Germany/Berlin satisfies NLnet's European-dimension requirement (verified 2026-12-07)."
     },
     {
       "id": "cloud-compute-credits-aws-activate-founders",
@@ -1558,16 +1574,16 @@
       "name": "Anthropic Claude for OSS",
       "category_id": "cloud-compute-credits",
       "category": "Cloud Compute Credits",
-      "amount": "$200/mo Max plan x 6mo",
+      "amount": "6mo Claude Ultra subscription (~$1.2K value)",
       "amount_max_usd": 6000000,
       "type": "Subscription",
       "solo_ok": "yes",
       "solo_ok_raw": "Yes",
-      "entity": "OSS maintainer 5K+ stars",
+      "entity": "500+ dependent repos OR 100+ packages OR 200K+ monthly downloads OR core maintainer",
       "geography": "Global",
       "url": "https://claude.com/contact-sales/claude-for-oss",
       "status": "open",
-      "notes": "Closes Jun 30 2026."
+      "notes": "No fixed deadline on current page (rolling/open-ended — old \"Closes Jun 30 2026\" is stale), subject to a 10,000-recipient cap. Benefit renamed from \"Max 20x\" to \"Claude Ultra\" (verified 2026-12-07)."
     },
     {
       "id": "cloud-compute-credits-openai-startup-program-t1",
