@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-07-19",
-  "total": 278,
+  "last_verified": "2026-12-10",
+  "total": 279,
   "categories": [
     {
       "id": "ai-lab-credits",
@@ -62,8 +62,8 @@
       "entity": "Academic/policy researchers",
       "geography": "Global",
       "url": "https://www.anthropic.com/economic-futures/program",
-      "status": "open",
-      "notes": "Quarterly cycles; next ~June 2026. Empirical economics framing required."
+      "status": "closed",
+      "notes": "Research Awards track not accepting applications as of Dec 2026 ('We are not currently accepting applications' per primary page); prior symposia deadlines (Jul/Sep 2025) long passed. Watch for reopening."
     },
     {
       "id": "ai-lab-credits-anthropic-external-researcher-access",
@@ -531,19 +531,19 @@
     },
     {
       "id": "oss-framework-grants-block-goose-grant",
-      "name": "Block Goose Grant",
+      "name": "Spiral Grants (formerly Goose Grant)",
       "category_id": "oss-framework-grants",
       "category": "OSS Framework Grants",
-      "amount": "Up to $100K",
+      "amount": "~$100K / 12mo",
       "amount_max_usd": 100000,
       "type": "Cash (milestone)",
       "solo_ok": "yes",
       "solo_ok_raw": "Yes",
-      "entity": "Individuals or small teams",
+      "entity": "Individuals or small teams, remote OK",
       "geography": "Global",
-      "url": "https://goose-docs.ai/grants/",
+      "url": "https://spiral.xyz/grants/",
       "status": "open",
-      "notes": "Rolling, open (re-verified Jul 2026). Goose moved to Linux Foundation Agentic AI Foundation Apr 2026 — apply via goose-docs.ai/grants Google Form (old block.github.io URL is dead). Focus: MCP integrations, security audits, agent autonomy, multi-modal, real-world automation. Milestone-based quarterly payouts; work must not be employer/client-funded. Launched Jul 2025 (no fresh 2026 round — continuous)."
+      "notes": "Administration moved from Block/Goose to Spiral (verified Dec 2026 — goose-docs.ai/grants now redirects applicants to spiral.xyz/grants). Scope narrowed to 'open source AI or Bitcoin,' explicitly non-commercial projects with long-term impact; typically 12-month grants ~$100K. Old block.github.io and goose-docs.ai Google Form URLs are stale."
     },
     {
       "id": "oss-framework-grants-uk-sovereign-ai-fund",
@@ -699,11 +699,11 @@
       "type": "Subscription",
       "solo_ok": "yes",
       "solo_ok_raw": "Yes",
-      "entity": "Maintainer 5K+ stars or 1M+ npm dl/mo",
+      "entity": "Maintainer: 500+ dependent repos, 100+ dependent packages, 200K+ monthly downloads, 100+ merged PRs/yr, 20+ contributors/yr, or OpenSSF criticality ≥0.4",
       "geography": "Global",
       "url": "https://claude.com/contact-sales/claude-for-oss",
       "status": "open",
-      "notes": "Closes Jun 30 2026. No-brainer if you maintain anything popular."
+      "notes": "No fixed deadline — primary page says 'Apply now' with rolling review (verified Dec 2026; stale 'Closes Jun 30 2026' note removed). Eligibility criteria broadened vs. old 5K-star/1M-download bar. No-brainer if you maintain anything popular."
     },
     {
       "id": "oss-framework-grants-numfocus-small-dev-grants",
@@ -719,7 +719,7 @@
       "geography": "Global",
       "url": "https://numfocus.org/programs/small-development-grants",
       "status": "open",
-      "notes": "Sept/Oct 2026 cycle. GitHub PR-based submission."
+      "notes": "Cadence corrected (verified Dec 2026): RFAs sent each January via newsletter (historical rounds ran June and October); prior 'Sept/Oct 2026 cycle' note was stale. GitHub PR-based submission."
     },
     {
       "id": "oss-framework-grants-astral-oss-fund",
@@ -3056,6 +3056,22 @@
       "url": "https://j-pal.org",
       "status": "open",
       "notes": "Emerging program."
+    },
+    {
+      "id": "gov-foundation-grants-nlnet-ngi-zero-codesupply",
+      "name": "NLnet NGI Zero CodeSupply",
+      "category_id": "gov-foundation-grants",
+      "category": "Government & Foundation Grants",
+      "amount": "€5K–€50K per grant",
+      "amount_max_usd": 52000,
+      "type": "Cash (milestone)",
+      "solo_ok": "yes",
+      "solo_ok_raw": "Yes (no legal entity required)",
+      "entity": "Individual or team, no legal entity needed",
+      "geography": "EU/Horizon Europe-eligible preferred (strong 'European dimension' required; ≥60% of funds to such team members)",
+      "url": "https://nlnet.nl/codesupply/",
+      "status": "open",
+      "notes": "NEW (verified Dec 2026). 2nd call opened Nov 3 2026, deadline Jan 3 2027 12:00 CET — within 6 weeks. ~€400K reserved this round. Focus: software supply-chain security — strong fit for an AI-agent security toolchain. Primary page: no legal entity required. NLnet withdrew from the related ELFA program Aug 2026 (those calls postponed indefinitely)."
     },
     {
       "id": "crypto-web3-grants-optimism-retropgf-retro-funding",
