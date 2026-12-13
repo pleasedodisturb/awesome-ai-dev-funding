@@ -1,11 +1,11 @@
 # Awesome AI Dev Funding [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Curated list of funding programs for AI developers — credits, grants, fellowships, accelerators, bounties, and revenue paths. **278 programs across 7 categories**, last verified 2026-07-19.
+> Curated list of funding programs for AI developers — credits, grants, fellowships, accelerators, bounties, and revenue paths. **279 programs across 7 categories**, last verified 2026-07-19.
 
 Built for **solo AI developers** without VC backing or institutional affiliation. Every program is annotated with whether it's actually accessible to a solo dev, the realistic award amount, and the current status.
 
 **Quick filters:**
-- 🟢 **116 programs** are *open* and *truly solo-friendly* — start here
+- 🟢 **117 programs** are *open* and *truly solo-friendly* — start here
 - Browse the [interactive filterable site →](#interactive-site) for sortable tables and search
 
 ---
@@ -15,7 +15,7 @@ Built for **solo AI developers** without VC backing or institutional affiliation
 - [AI Lab Credits](#ai-lab-credits) (31)
 - [OSS Framework Grants](#oss-framework-grants) (24)
 - [Cloud Compute Credits](#cloud-compute-credits) (46)
-- [Accelerators & Fellowships](#accelerators--fellowships) (33)
+- [Accelerators & Fellowships](#accelerators--fellowships) (34)
 - [Government & Foundation Grants](#government--foundation-grants) (55)
 - [Crypto / Web3 Grants](#crypto--web3-grants) (39)
 - [Production & Revenue Paths](#production--revenue-paths) (50)
@@ -147,7 +147,7 @@ _46 programs_
 
 ## Accelerators & Fellowships
 
-_33 programs_
+_34 programs_
 
 | Program | Amount | Solo OK | Status | Notes |
 | --- | --- | --- | --- | --- |
@@ -166,6 +166,7 @@ _33 programs_
 | 🟢 [Founders Inc. AI Hardware Residency](https://f.inc/ai-hardware-residency) | Up to $50K investment + lab | Yes | Open | 3rd cohort kicked off Apr 1 2026. SF in-person. |
 | 🟢 [Stripe Atlas](https://stripe.com/atlas) | $2.5K Stripe + $50K partner | Yes | Open | Infrastructure not funding. Every solo founder should use. |
 | 🟢 [Tinygrad / tiny corp / comma.ai](https://tinygrad.org/) | Bounty payments | Yes | Open | No formal fellowship. Bounties via GitHub. |
+| 🟢 [Creditable Builder Program](https://creditable.vc/apply) | $200/mo funded AI plan | Yes | Open | Proposed 7% equity under a separate agreement. Credits depend on eligibility. No deck required. |
 | 🟡 [HF0 Residency](https://www.hf0.com/) | Up to $1M uncapped | Conditional | Open | 12-week residency. Not for first-time founders. |
 | 🟠 [Convergent Research (FROs)](https://www.convergentresearch.org/) | Salary | No | Open | Job pipeline not founder program. |
 | 🟡 [Open Philanthropy Tech AI Safety RFP](https://coefficientgiving.org/funds/navigating-transformative-ai/request-for-proposals-technical-ai-safety-research/) | Variable; pool $40M | Yes | Conditional | 300-word EOI first. Watch for 2026 reissue. |
