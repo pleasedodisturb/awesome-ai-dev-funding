@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-07-19",
-  "total": 278,
+  "last_verified": "2026-12-13",
+  "total": 279,
   "categories": [
     {
       "id": "ai-lab-credits",
@@ -537,13 +537,13 @@
       "amount": "Up to $100K",
       "amount_max_usd": 100000,
       "type": "Cash (milestone)",
-      "solo_ok": "yes",
-      "solo_ok_raw": "Yes",
+      "solo_ok": "conditional",
+      "solo_ok_raw": "Conditional (non-commercial only)",
       "entity": "Individuals or small teams",
       "geography": "Global",
-      "url": "https://goose-docs.ai/grants/",
+      "url": "https://spiral.xyz/grants/",
       "status": "open",
-      "notes": "Rolling, open (re-verified Jul 2026). Goose moved to Linux Foundation Agentic AI Foundation Apr 2026 — apply via goose-docs.ai/grants Google Form (old block.github.io URL is dead). Focus: MCP integrations, security audits, agent autonomy, multi-modal, real-world automation. Milestone-based quarterly payouts; work must not be employer/client-funded. Launched Jul 2025 (no fresh 2026 round — continuous)."
+      "notes": "Admin changed again (verified direct 2026-12-13): goose-docs.ai/grants/ no longer hosts its own Google Form — it now redirects to Spiral (Block's OSS/bitcoin fund), which administers it via emailed proposal to grants@spiral.xyz, ~12mo terms, ~$100K, non-commercial projects, individual contributors worldwide, no portal/deadline. Spiral's own page doesn't name 'Goose' specifically, so the AI-agent branding is unconfirmed pending aaif.io (blocked by this session's network policy) — verify the Goose-specific angle still applies before pitching that framing."
     },
     {
       "id": "oss-framework-grants-uk-sovereign-ai-fund",
@@ -694,16 +694,16 @@
       "name": "Anthropic Claude for OSS",
       "category_id": "oss-framework-grants",
       "category": "OSS Framework Grants",
-      "amount": "$1.2K (6mo Max 20x)",
+      "amount": "6mo Claude Ultra (~$1.2K, was 'Max 20x')",
       "amount_max_usd": 6000000,
       "type": "Subscription",
       "solo_ok": "yes",
       "solo_ok_raw": "Yes",
-      "entity": "Maintainer 5K+ stars or 1M+ npm dl/mo",
+      "entity": "Maintainer: 500+ dependent repos / 100+ dependent pkgs / 200K+ dl/mo, OR foundation committer, OR 100+ merged PRs/12mo, OR 20+ ext. contributors, OR OpenSSF criticality ≥0.4 — or apply anyway",
       "geography": "Global",
       "url": "https://claude.com/contact-sales/claude-for-oss",
       "status": "open",
-      "notes": "Closes Jun 30 2026. No-brainer if you maintain anything popular."
+      "notes": "Re-verified direct from claude.com 2026-12-13: page states NO closing date — the previously-recorded 'Closes Jun 30 2026' was stale and would have wrongly signaled this is closed; it is still open/rolling. Plan renamed Max 20x -> Ultra, same $200/mo per Anthropic's Help Center (support.claude.com/en/articles/17728952), no price change. Eligibility bar is now explicit and broader than old '5K+ stars' threshold; page also invites maintainers who don't fit the listed criteria to 'apply anyway.'"
     },
     {
       "id": "oss-framework-grants-numfocus-small-dev-grants",
@@ -3056,6 +3056,22 @@
       "url": "https://j-pal.org",
       "status": "open",
       "notes": "Emerging program."
+    },
+    {
+      "id": "gov-foundation-grants-nlnet-codesupply",
+      "name": "NLnet CodeSupply",
+      "category_id": "gov-foundation-grants",
+      "category": "Government & Foundation Grants",
+      "amount": "€5K-€50K",
+      "amount_max_usd": 50000,
+      "type": "Cash",
+      "solo_ok": "yes",
+      "solo_ok_raw": "Yes (individuals/informal teams, no legal entity required)",
+      "entity": "Independent OK",
+      "geography": "Global (NGI/Horizon-Europe-funded; some third-party aggregators report an unconfirmed European-dimension expectation — moot for an EU-based applicant)",
+      "url": "https://nlnet.nl/codesupply/",
+      "status": "open",
+      "notes": "New entry, verified direct from nlnet.nl/codesupply/ 2026-12-13: open call opened Nov 3 2026, deadline Jan 3 2027 12:00 CET (noon). €5K-50K per project. Page: 'Project results shall always become available under a recognised free or open source license' and supports 'independent researchers and developers and organisations' — no legal entity needed. EU/NGI-funded software-supply-chain-security fund; strong fit for a credential-proxy / audit-log / supply-chain-analysis toolchain under MIT/AGPL. (Sibling NLnet fund, ELFA, is NOT open — NLnet withdrew from that consortium per an Aug 2026 notice on nlnet.nl/ELFA/; calls there are postponed indefinitely.)"
     },
     {
       "id": "crypto-web3-grants-optimism-retropgf-retro-funding",
