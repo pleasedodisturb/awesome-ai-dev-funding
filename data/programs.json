@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "last_verified": "2026-07-19",
-  "total": 278,
+  "total": 279,
   "categories": [
     {
       "id": "ai-lab-credits",
@@ -2176,6 +2176,22 @@
       "url": "https://tinygrad.org/",
       "status": "open",
       "notes": "No formal fellowship. Bounties via GitHub."
+    },
+    {
+      "id": "accelerators-fellowships-creditable",
+      "name": "Creditable Builder Program",
+      "category_id": "accelerators-fellowships",
+      "category": "Accelerators & Fellowships",
+      "amount": "$200/mo funded AI plan",
+      "amount_max_usd": null,
+      "type": "In-kind support for proposed equity",
+      "solo_ok": "yes",
+      "solo_ok_raw": "Yes",
+      "entity": "Individual builders or teams, including idea stage",
+      "geography": "Global",
+      "url": "https://creditable.vc/apply",
+      "status": "open",
+      "notes": "Proposed 7% equity under a separate agreement. Credits depend on eligibility. No deck required."
     },
     {
       "id": "gov-foundation-grants-nsf-sbir-sttr-phase-i-ai",
