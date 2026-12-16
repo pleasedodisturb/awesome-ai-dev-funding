@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-07-19",
-  "total": 278,
+  "last_verified": "2026-12-16",
+  "total": 279,
   "categories": [
     {
       "id": "ai-lab-credits",
@@ -534,16 +534,16 @@
       "name": "Block Goose Grant",
       "category_id": "oss-framework-grants",
       "category": "OSS Framework Grants",
-      "amount": "Up to $100K",
+      "amount": "$100K USD / 12mo",
       "amount_max_usd": 100000,
       "type": "Cash (milestone)",
       "solo_ok": "yes",
       "solo_ok_raw": "Yes",
-      "entity": "Individuals or small teams",
-      "geography": "Global",
-      "url": "https://goose-docs.ai/grants/",
+      "entity": "Individuals or small teams; open-source non-commercial",
+      "geography": "Global (remote)",
+      "url": "https://spiral.xyz/grants/",
       "status": "open",
-      "notes": "Rolling, open (re-verified Jul 2026). Goose moved to Linux Foundation Agentic AI Foundation Apr 2026 — apply via goose-docs.ai/grants Google Form (old block.github.io URL is dead). Focus: MCP integrations, security audits, agent autonomy, multi-modal, real-world automation. Milestone-based quarterly payouts; work must not be employer/client-funded. Launched Jul 2025 (no fresh 2026 round — continuous)."
+      "notes": "Administration moved: goose-docs.ai/grants now states the program 'is now administered by Spiral' (Block's open-source funding arm) and routes applicants to spiral.xyz/grants — the old direct Google Form is gone. Spiral page confirms $100K USD / 12 months / remote + travel stipend, for 'open-source, non-commercial projects'; apply via grants@spiral.xyz with proposal, prototype proof-of-work, <1min pitch video. No fixed deadline stated. Verified via goose-docs.ai/grants and spiral.xyz/grants, Dec 16 2026."
     },
     {
       "id": "oss-framework-grants-uk-sovereign-ai-fund",
@@ -694,16 +694,16 @@
       "name": "Anthropic Claude for OSS",
       "category_id": "oss-framework-grants",
       "category": "OSS Framework Grants",
-      "amount": "$1.2K (6mo Max 20x)",
+      "amount": "$1.2K (6mo Claude Ultra)",
       "amount_max_usd": 6000000,
       "type": "Subscription",
       "solo_ok": "yes",
       "solo_ok_raw": "Yes",
-      "entity": "Maintainer 5K+ stars or 1M+ npm dl/mo",
+      "entity": "500+ dependent repos, OR 100+ dependent packages, OR 200K+ combined monthly downloads, OR recognized foundation maintainer, OR 100+ merged external PRs/12mo, OR 20+ external contributor repo, OR OpenSSF criticality ≥0.4",
       "geography": "Global",
       "url": "https://claude.com/contact-sales/claude-for-oss",
       "status": "open",
-      "notes": "Closes Jun 30 2026. No-brainer if you maintain anything popular."
+      "notes": "No fixed deadline: official terms (anthropic.com/claude-for-oss-terms, verified Dec 16 2026) state the application period 'remains open until Anthropic closes it' — the earlier Jun 30 2026 date no longer applies. Tier renamed Max 20x → Claude Ultra (same $200/mo value, 6 months). Eligibility bars corrected per live sign-up page: no star-count threshold is listed; qualifying paths are dependent-repo/package counts, download volume, foundation-maintainer status, PR-contribution volume, or OpenSSF criticality score. No-brainer if you maintain anything popular."
     },
     {
       "id": "oss-framework-grants-numfocus-small-dev-grants",
@@ -1558,16 +1558,16 @@
       "name": "Anthropic Claude for OSS",
       "category_id": "cloud-compute-credits",
       "category": "Cloud Compute Credits",
-      "amount": "$200/mo Max plan x 6mo",
+      "amount": "$200/mo Claude Ultra x 6mo",
       "amount_max_usd": 6000000,
       "type": "Subscription",
       "solo_ok": "yes",
       "solo_ok_raw": "Yes",
-      "entity": "OSS maintainer 5K+ stars",
+      "entity": "500+ dependent repos, OR 100+ dependent packages, OR 200K+ combined monthly downloads, OR equivalent maintainer/contributor bar",
       "geography": "Global",
       "url": "https://claude.com/contact-sales/claude-for-oss",
       "status": "open",
-      "notes": "Closes Jun 30 2026."
+      "notes": "No fixed deadline — rolling until Anthropic closes the program (verified via anthropic.com/claude-for-oss-terms, Dec 16 2026); earlier Jun 30 2026 date superseded. Tier renamed Max 20x → Claude Ultra, same $200/mo x 6mo value. No star-count threshold on live sign-up page."
     },
     {
       "id": "cloud-compute-credits-openai-startup-program-t1",
@@ -2176,6 +2176,22 @@
       "url": "https://tinygrad.org/",
       "status": "open",
       "notes": "No formal fellowship. Bounties via GitHub."
+    },
+    {
+      "id": "gov-foundation-grants-nlnet-ngi0-codesupply",
+      "name": "NLnet NGI0 CodeSupply Fund",
+      "category_id": "gov-foundation-grants",
+      "category": "Government & Foundation Grants",
+      "amount": "€5K–€50K per proposal",
+      "amount_max_usd": 50000,
+      "type": "Cash",
+      "solo_ok": "yes",
+      "solo_ok_raw": "Yes (individual applicants explicitly listed)",
+      "entity": "Individual, no legal entity required; applicants outside Horizon Europe countries must explain the European dimension of their work",
+      "geography": "EU-preferred (Horizon Europe countries), others can apply with justification",
+      "url": "https://nlnet.nl/codesupply/",
+      "status": "open",
+      "notes": "Second CodeSupply call opened Nov 3 2026; deadline Jan 3 2027 12:00 CET — was previously flagged 'coming soon', now live. Funds FOSS software-supply-chain-security / packaging-metadata work: auxiliary tools, UX, standards integrations, key-infra improvements, new/disruptive ideas. €5K-€50K per proposal, results must be OSS-licensed. nlnet.nl/propose/ confirms individuals (incl. those without a legal entity) may apply; EU-dimension required if applicant is outside Horizon Europe countries. Strong fit for the AI-agent security toolchain (supply-chain analysis) project. Verified via nlnet.nl/codesupply/ and nlnet.nl/propose/, Dec 16 2026."
     },
     {
       "id": "gov-foundation-grants-nsf-sbir-sttr-phase-i-ai",
