@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-07-19",
-  "total": 278,
+  "last_verified": "2026-12-19",
+  "total": 279,
   "categories": [
     {
       "id": "ai-lab-credits",
@@ -531,7 +531,7 @@
     },
     {
       "id": "oss-framework-grants-block-goose-grant",
-      "name": "Block Goose Grant",
+      "name": "Goose Grant (Spiral)",
       "category_id": "oss-framework-grants",
       "category": "OSS Framework Grants",
       "amount": "Up to $100K",
@@ -541,9 +541,9 @@
       "solo_ok_raw": "Yes",
       "entity": "Individuals or small teams",
       "geography": "Global",
-      "url": "https://goose-docs.ai/grants/",
+      "url": "https://spiral.xyz/grants/",
       "status": "open",
-      "notes": "Rolling, open (re-verified Jul 2026). Goose moved to Linux Foundation Agentic AI Foundation Apr 2026 — apply via goose-docs.ai/grants Google Form (old block.github.io URL is dead). Focus: MCP integrations, security audits, agent autonomy, multi-modal, real-world automation. Milestone-based quarterly payouts; work must not be employer/client-funded. Launched Jul 2025 (no fresh 2026 round — continuous)."
+      "notes": "Administration moved from goose/Block to Spiral (re-verified Dec 2026); goose-docs.ai/grants now just redirects applicants to spiral.xyz/grants. $100K/12mo, remote. Apply with proposal + prototype + 1-min pitch video. No deadline listed."
     },
     {
       "id": "oss-framework-grants-uk-sovereign-ai-fund",
@@ -2560,6 +2560,22 @@
       "url": "https://www.eurekanetwork.org/programmes-and-calls/eurostars/eurostars-march-2026/",
       "status": "open",
       "notes": "SME budget ≥50%. ≤36 mo."
+    },
+    {
+      "id": "gov-foundation-grants-nlnet-ngi-zero-codesupply",
+      "name": "NLnet NGI Zero CodeSupply",
+      "category_id": "gov-foundation-grants",
+      "category": "Government & Foundation Grants",
+      "amount": "€5K–€50K",
+      "amount_max_usd": 50000,
+      "type": "Cash",
+      "solo_ok": "yes",
+      "solo_ok_raw": "Yes (apply as \"Individual\", no entity needed)",
+      "entity": "Individual / FOSS project",
+      "geography": "EU (Horizon Europe \"European dimension\" expected)",
+      "url": "https://nlnet.nl/codesupply/",
+      "status": "open",
+      "notes": "2nd call opened Nov 3 2026, deadline Jan 3 2027 12:00 CET. €400K pool. EU-funded FOSS software-supply-chain-security grants (SBOM/packaging metadata, vuln data, interop). Good fit for Berlin-based solo devs."
     },
     {
       "id": "gov-foundation-grants-bmbf-kmu-innovativ-ai",
