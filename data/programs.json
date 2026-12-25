@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_verified": "2026-07-19",
-  "total": 278,
+  "last_verified": "2026-12-25",
+  "total": 279,
   "categories": [
     {
       "id": "ai-lab-credits",
@@ -536,14 +536,14 @@
       "category": "OSS Framework Grants",
       "amount": "Up to $100K",
       "amount_max_usd": 100000,
-      "type": "Cash (milestone)",
+      "type": "Cash",
       "solo_ok": "yes",
       "solo_ok_raw": "Yes",
       "entity": "Individuals or small teams",
       "geography": "Global",
-      "url": "https://goose-docs.ai/grants/",
+      "url": "https://spiral.xyz/grants/",
       "status": "open",
-      "notes": "Rolling, open (re-verified Jul 2026). Goose moved to Linux Foundation Agentic AI Foundation Apr 2026 — apply via goose-docs.ai/grants Google Form (old block.github.io URL is dead). Focus: MCP integrations, security audits, agent autonomy, multi-modal, real-world automation. Milestone-based quarterly payouts; work must not be employer/client-funded. Launched Jul 2025 (no fresh 2026 round — continuous)."
+      "notes": "Verified Dec 2026: goose-docs.ai/grants now states \"The goose Grant program is now administered by Spiral\" and directs applicants to spiral.xyz/grants. Spiral's own page confirms: \"$100K USD. 12 months. Remote.\" plus a travel stipend, funding \"open-source, non-commercial\" bitcoin or AI projects. Apply with a proposal, a proof-of-concept link, and a <1min video pitch (grants@spiral.xyz). No milestone/quarterly structure stated on the new page (unlike the old block.xyz listing) — treat prior milestone-payout detail as superseded. Goose itself is governed separately via Linux Foundation AAIF (Apr 2026)."
     },
     {
       "id": "oss-framework-grants-uk-sovereign-ai-fund",
@@ -4480,6 +4480,22 @@
       "url": "https://www.indiehackers.com",
       "status": "conditional",
       "notes": "Variable."
+    },
+    {
+      "id": "gov-foundation-grants-nlnet-codesupply",
+      "name": "NLnet CodeSupply",
+      "category_id": "gov-foundation-grants",
+      "category": "Government & Foundation Grants",
+      "amount": "€5K–€50K",
+      "amount_max_usd": 50000,
+      "type": "Cash (non-dilutive)",
+      "solo_ok": "yes",
+      "solo_ok_raw": "Yes (individuals + no-legal-entity collectives explicitly OK)",
+      "entity": "Individuals / collectives w/o legal entity / orgs",
+      "geography": "EU (Horizon Europe-eligible countries; others must justify ‘European dimension’)",
+      "url": "https://nlnet.nl/codesupply/",
+      "status": "open",
+      "notes": "2nd call opened Nov 3 2026, deadline Jan 3 2027 12:00 CET (€400K total pool). EC Horizon Europe-funded (DG CNECT, grant 101298846) via NLnet, part of Open Internet Stack. Funds FOSS work on “software supply chain security”, packaging metadata, licensing/regulatory compliance, auxiliary tools — strong fit for a credential-proxy/audit-log/supply-chain-analysis toolchain. Applicant types include individuals and “collectives without legal entity” (no incorporation needed). Caveat: “Proposals and projects should be made by humans, not AI.” Berlin applicant is Horizon Europe-eligible by default. NGI0/Core and Entrust lines are currently closed; sibling fund Restack (digital-infrastructure focus) also reopened on the same Nov 3 2026 / Jan 3 2027 cadence if broader infra framing fits better."
     }
   ]
 }
