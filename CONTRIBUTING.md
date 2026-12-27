@@ -34,6 +34,11 @@ Top priorities, in order:
      "notes":       "≤200 chars, blunt about reality (no marketing fluff)"
    }
    ```
+   Two optional fields:
+   - `last_verified` (`YYYY-MM-DD`): the day someone read the funder's own page. Leave it out if the page could not be read.
+   - `next_deadline` (`YYYY-MM-DD`): the next application deadline. Remove or replace it once it passes.
+
+   This file is public. Keep notes about the program only, never about a specific applicant.
 3. Run the build:
    ```bash
    bash scripts/build.sh
