@@ -1,11 +1,11 @@
 # Awesome AI Dev Funding [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> Curated list of funding programs for AI developers — credits, grants, fellowships, accelerators, bounties, and revenue paths. **278 programs across 7 categories**, last verified 2026-07-19.
+> Curated list of funding programs for AI developers — credits, grants, fellowships, accelerators, bounties, and revenue paths. **279 programs across 7 categories**, last verified 2027-01-01.
 
 Built for **solo AI developers** without VC backing or institutional affiliation. Every program is annotated with whether it's actually accessible to a solo dev, the realistic award amount, and the current status.
 
 **Quick filters:**
-- 🟢 **116 programs** are *open* and *truly solo-friendly* — start here
+- 🟢 **117 programs** are *open* and *truly solo-friendly* — start here
 - Browse the [interactive filterable site →](#interactive-site) for sortable tables and search
 
 ---
@@ -13,7 +13,7 @@ Built for **solo AI developers** without VC backing or institutional affiliation
 ## Contents
 
 - [AI Lab Credits](#ai-lab-credits) (31)
-- [OSS Framework Grants](#oss-framework-grants) (24)
+- [OSS Framework Grants](#oss-framework-grants) (25)
 - [Cloud Compute Credits](#cloud-compute-credits) (46)
 - [Accelerators & Fellowships](#accelerators--fellowships) (33)
 - [Government & Foundation Grants](#government--foundation-grants) (55)
@@ -63,13 +63,14 @@ _31 programs_
 
 ## OSS Framework Grants
 
-_24 programs_
+_25 programs_
 
 | Program | Amount | Solo OK | Status | Notes |
 | --- | --- | --- | --- | --- |
-| 🟢 [Anthropic Claude for OSS](https://claude.com/contact-sales/claude-for-oss) | $1.2K (6mo Max 20x) | Yes | Open | Closes Jun 30 2026. No-brainer if you maintain anything popular. |
-| 🟢 [Block Goose Grant](https://goose-docs.ai/grants/) | Up to $100K | Yes | Open | Rolling, open (re-verified Jul 2026). Goose moved to Linux Foundation Agentic AI Foundation Apr 2026 — appl... |
+| 🟢 [Anthropic Claude for Open Source](https://claude.com/contact-sales/claude-for-oss) | 6 months free Claude Ultra | Yes | Open | Re-verified Jan 2027: program rebranded "Claude for Open Source"; old "5K+ stars or 1M+ npm dl/mo" and "Jun... |
+| 🟢 [Goose Grant Program (via Spiral)](https://spiral.xyz/grants/) | $100K / 12mo | Yes | Open | Re-verified Jan 2027: goose-docs.ai/grants now states "The goose Grant program is now administered by Spira... |
 | 🟢 [FLOSS/fund (Zerodha)](https://floss.fund/) | $10K–$100K | Yes | Open | $1M annual. funding.json manifest submission. |
+| 🟢 [NLnet CodeSupply](https://nlnet.nl/codesupply/) | €5K–€50K per project | Yes | Open | NEW, verified Jan 1 2027 against nlnet.nl/codesupply/ and /codesupply/eligibility/. Second call opened Nov ... |
 | 🟢 [Daytona Startup Credits](https://www.daytona.io/startups) | $50K credits | Yes | Open | Useful for sandboxed code execution use cases. |
 | 🟢 [OpenAI Codex OSS Fund](https://openai.com/form/codex-open-source-fund/) | $25K API credits | Yes | Open | Rolling. Bonus: ≥1K star repos get free ChatGPT Pro. |
 | 🟢 [Modal Startup Credits](https://modal.com/startups) | $25K | Yes | Open | Pair with Codex Fund for compute + inference coverage. |
@@ -98,7 +99,7 @@ _46 programs_
 
 | Program | Amount | Solo OK | Status | Notes |
 | --- | --- | --- | --- | --- |
-| 🟢 [Anthropic Claude for OSS](https://claude.com/contact-sales/claude-for-oss) | $200/mo Max plan x 6mo | Yes | Open | Closes Jun 30 2026. |
+| 🟢 [Anthropic Claude for Open Source](https://claude.com/contact-sales/claude-for-oss) | 6 months free Claude Ultra | Yes | Open | Re-verified Jan 2027: rebranded "Claude for Open Source"; "5K+ stars" and "Jun 30 2026" close date are stal... |
 | 🟢 [Cerebras Free Tier](https://www.cerebras.ai/pricing) | 1M tokens/day | Yes | Open | Best free tier in 2026. 8K context cap. |
 | 🟢 [Linode/Akamai Rise](https://www.linode.com/start-ups/rise/) | Up to $120K (Y1) | Yes | Open | 3-yr program. Y1 unused doesn't roll. |
 | 🟢 [Oracle for Startups](https://www.oracle.com/cloud/oracle-for-startups/) | Up to ~$100K equiv | Yes | Open | 70% discount on paid usage. Niche AI integrations. |
